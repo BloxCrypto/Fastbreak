@@ -13,12 +13,12 @@ issueTrackerURL="https://github.com/Lothrazar/ForgeTemplate/issues" #optional
 # A list of mods - how many allowed here is determined by the individual mod loader
 [[mods]] #mandatory
 # The modid of the mod
-modId="examplemod" #mandatory
+modId="fastbreak" #mandatory
 # The version number of the mod - there's a few well known ${} variables useable here or just hardcode it
 version="${mod_version}" #mandatory
  # A display name for the mod
  
-displayName="examplemod" #mandatory
+displayName="Fastbreak" #mandatory
 # A URL to query for updates for this mod. See the JSON update specification <here>
 updateJSONURL="https://raw.githubusercontent.com/Lothrazar/ForgeTemplate/trunk/1.20/update.json" #optional
 # A URL for the "homepage" for this mod, displayed in the mod UI # replace with your website
@@ -36,19 +36,19 @@ description='''
 Fastbreak adds a configurable mining-speed boost so blocks break much faster in Forge 1.20.1.
 '''
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
-[[dependencies.examplemod]] #optional
+[[dependencies.fastbreak]] #optional
     modId="forge" 
     mandatory=true 
     versionRange="${neo_version_range}" 
     ordering="NONE"
     side="BOTH"
-[[dependencies.examplemod]]
+[[dependencies.fastbreak]]
     modId="minecraft"
     mandatory=true
     versionRange="[${mc_version},)"
     ordering="NONE"
     side="BOTH"
-[[dependencies.examplemod]]
+[[dependencies.fastbreak]]
     modId="flib"
     mandatory=true
     versionRange="[${flib_version},)"

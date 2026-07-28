@@ -12,7 +12,7 @@ import org.apache.logging.log4j.Logger;
 @Mod(ModMain.MODID)
 public class ModMain {
 
-  public static final String MODID = "examplemod";
+  public static final String MODID = "fastbreak";
   public static final Logger LOGGER = LogManager.getLogger();
 
   public ModMain() {

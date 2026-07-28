@@ -134,6 +134,8 @@ dependencies {
 // implementation fg.deobf("blank:flib-1.20.1:${flib_version}")
     implementation fg.deobf("curse.maven:flib-661261:${flib_file}")
 
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.9.2'
+
     // Specify the version of Minecraft to use.
     // Any artifact can be supplied so long as it has a "userdev" classifier artifact and is a compatible patcher artifact.
     // The "userdev" classifier will be requested and setup by ForgeGradle.
@@ -242,4 +244,8 @@ task cleanJar {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+test {
+    useJUnitPlatform()
 }
