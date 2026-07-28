@@ -1,6 +1,5 @@
 package com.lothrazar.examplemod;
 
-import net.minecraftforge.client.ConfigScreenHandler;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.ModLoadingContext;
@@ -25,18 +24,10 @@ public class ModMain {
     new ConfigManager();
     MinecraftForge.EVENT_BUS.register(new PlayerMiningSpeedHandler());
     FMLJavaModLoadingContext.get().getModEventBus().addListener(this::setup);
-    FMLJavaModLoadingContext.get().getModEventBus().addListener(this::setupClient);
     ModLoadingContext.get().registerConfig(net.minecraftforge.fml.config.ModConfig.Type.COMMON, ConfigManager.getConfigSpec());
   }
 
   private void setup(final FMLCommonSetupEvent event) {
     LOGGER.info("Fastbreak enabled");
-  }
-
-  private void setupClient(final FMLClientSetupEvent event) {
-    ModLoadingContext.get().registerExtensionPoint(
-        ConfigScreenHandler.ConfigScreenFactory.class,
-        () -> new ConfigScreenHandler.ConfigScreenFactory((mc, parent) -> new FastBreakConfigScreen(parent))
-    );
   }
 }

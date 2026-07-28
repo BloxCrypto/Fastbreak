@@ -54,5 +54,11 @@ Fastbreak adds a configurable mining-speed boost so blocks break much faster in 
     versionRange="[${flib_version},)"
     ordering="NONE"
     side="BOTH"
+[[dependencies.fastbreak]]
+    modId="configured"
+    mandatory=false
+    versionRange="[2.2.0,)"
+    ordering="AFTER"
+    side="CLIENT"
 	
 	
