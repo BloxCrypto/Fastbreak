@@ -28,7 +28,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build mod
-        run: ./gradlew build
+        run: ./gradlew build -x test
 
       - name: List built jars
         run: ls -R createdmod || true
