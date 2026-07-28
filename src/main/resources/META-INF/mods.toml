@@ -33,7 +33,7 @@ authors="${mod_authors}" #optional
 # The description text for the mod (multi line!) (#mandatory)
 
 description='''
-examplemod by ${mod_authors}
+Fastbreak adds a configurable mining-speed boost so blocks break much faster in Forge 1.20.1.
 '''
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.examplemod]] #optional
